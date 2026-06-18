@@ -49,7 +49,7 @@ I am a passionate Student Developer from Myanmar, focused on building robust des
 
 ## 📬 Connect with Me
 * 📧 **Email:** kairoknox69@gmail.com
-* 🐙 **GitHub:** [github.com/your-username](https://github.com/your-username)
+* 🐙 **GitHub:** [github.com/your-username](https://github.com/zwehlyanphone)
 
 ---
 *“Building software step by step, turning logic into reality.”*
