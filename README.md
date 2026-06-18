@@ -4,6 +4,23 @@ I am a passionate Student Developer from Myanmar, focused on building robust des
 
 ---
 
+## 📊 My GitHub Stats
+
+<p align="left">
+  <!-- General Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=zwehlyanphone&show_icons=true&theme=tokyonight&count_private=true" alt="Zwe's GitHub Stats" height="180" />
+  
+  <!-- GitHub Streak Card -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zwehlyanphone&theme=tokyonight" alt="Zwe's GitHub Streak" height="180" />
+</p>
+
+<p align="left">
+  <!-- Most Used Languages Card -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zwehlyanphone&layout=compact&theme=tokyonight&hide_langs_src=true" alt="Top Languages" height="180" />
+</p>
+
+---
+
 ## 🛠️ Tech Stack & Tools
 * **Languages:** HTML5, CSS3, JavaScript, PHP, Java (J2SE / J2EE)
 * **Database & Tools:** MySQL, Laragon, Visual Studio Code, Eclipse / STS
@@ -40,7 +57,7 @@ I am a passionate Student Developer from Myanmar, focused on building robust des
 
 ---
 
-## 📊 Certifications & Learning Roadmap
+## 📜 Certifications & Learning Roadmap
 * ✅ **ITPEC Information Technology Passport (IP)** — Passed
 * ⏳ **ITPEC Fundamental Information Technology Engineer (FE)** — Currently Preparing
 * ⏳ **Japanese Language Proficiency Test (N4)** — Currently Studying
@@ -49,7 +66,7 @@ I am a passionate Student Developer from Myanmar, focused on building robust des
 
 ## 📬 Connect with Me
 * 📧 **Email:** kairoknox69@gmail.com
-* 🐙 **GitHub:** [github.com/your-username](https://github.com/zwehlyanphone)
+* 🐙 **GitHub:** [github.com/zwehlyanphone](https://github.com/zwehlyanphone)
 
 ---
 *“Building software step by step, turning logic into reality.”*
